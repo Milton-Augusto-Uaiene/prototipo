@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c6b5b">
+  <title>Nosso Casamento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="opening" id="opening">
+    <div class="envelope">
+      <span class="envelope-icon">💌</span>
+      <p>Você recebeu um convite</p>
+      <button class="btn btn-light" id="enterInvitation">Abrir convite</button>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <a href="#inicio" class="brand">M & P</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#historia">Nossa História</a>
+      <a href="#casamento">Casamento</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#padrinhos">Padrinhos</a>
+      <a href="#rsvp">RSVP</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-slides">
+        <div class="hero-slide active" style="background-image:url('assets/images/carousel-1.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('assets/images/carousel-1.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('assets/images/carousel-2.jpg')"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Com alegria em nossos corações</p>
+        <h1><span data-groom>Milton</span> <small>&</small> <span data-bride>Paula</span></h1>
+        <p class="hero-quote">Dois corações, uma história, um amor para toda a vida.</p>
+        <p class="hero-date" data-date>25 • 12 • 2026</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#historia">Nossa história</a>
+          <a class="btn btn-outline" href="#rsvp">Confirmar presença</a>
+        </div>
+      </div>
+      <div class="slide-dots" id="slideDots"></div>
+      <a class="scroll-down" href="#contador">↓</a>
+    </section>
+
+    <section class="section intro" id="contador">
+      <div class="section-heading reveal">
+        <span class="eyebrow">O grande dia está chegando</span>
+        <h2>Contando os dias para o nosso <em>sim</em></h2>
+        <p>Queremos viver este momento especial ao lado das pessoas que amamos.</p>
+      </div>
+      <div class="countdown reveal" id="countdown">
+        <div><strong id="days">00</strong><span>Dias</span></div>
+        <div><strong id="hours">00</strong><span>Horas</span></div>
+        <div><strong id="minutes">00</strong><span>Minutos</span></div>
+        <div><strong id="seconds">00</strong><span>Segundos</span></div>
+      </div>
+      <div class="ornament">✦</div>
+    </section>
+
+    <section class="section story" id="historia">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Era uma vez...</span>
+        <h2>Nossa <em>História</em></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><div class="timeline-dot">01</div><div class="timeline-card"><span>2019</span><h3>O Primeiro Encontro</h3><p>Foi naquele dia que nossos caminhos se cruzaram e uma nova história começou.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-dot">02</div><div class="timeline-card"><span>2020</span><h3>Primeiro Encontro Romântico</h3><p>Entre conversas, sorrisos e sonhos, descobrimos que havia algo muito especial entre nós.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-dot">03</div><div class="timeline-card"><span>2022</span><h3>Um Novo Capítulo</h3><p>Começamos a construir juntos os planos e sonhos que hoje nos trouxeram até aqui.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-dot">04</div><div class="timeline-card"><span>2025</span><h3>O Pedido</h3><p>Uma pergunta mudou nossas vidas para sempre. E a resposta foi um lindo “sim”.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-dot">05</div><div class="timeline-card"><span>2026</span><h3>O Casamento</h3><p>Agora vamos celebrar o amor e começar oficialmente o nosso para sempre.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section couple">
+      <div class="section-heading reveal"><span class="eyebrow">Duas histórias que se encontraram</span><h2>Sobre <em>Nós</em></h2></div>
+      <div class="couple-grid">
+        <article class="person-card reveal"><div class="person-image"><img src="assets/images/Milton.jpg" alt="Foto do noivo" loading="lazy"></div><span>O Noivo</span><h3 data-groom>Milton</h3><p>“Encontrei nela a companheira com quem quero compartilhar todos os meus amanhãs.”</p></article>
+        <article class="person-card reveal"><div class="person-image"><img src="assets/images/Paula.jpg" alt="Foto da noiva" loading="lazy"></div><span>A Noiva</span><h3 data-bride>Maria</h3><p>“Ao lado dele descobri que o amor também pode ser lar, amizade e aventura.”</p></article>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="reveal"><p>“Todo amor verdadeiro começa com uma história. A nossa merece ser celebrada.”</p></div>
+    </section>
+
+    <section class="section details" id="casamento">
+      <div class="section-heading reveal"><span class="eyebrow">Reserve esta data</span><h2>O Grande <em>Dia</em></h2></div>
+      <div class="details-grid">
+        <article class="detail-card reveal"><div class="detail-icon">♢</div><span>Cerimônia</span><h3 data-ceremony-venue>Igreja Exemplo</h3><p data-ceremony-time>16:00</p><small data-ceremony-address>Endereço da cerimônia</small></article>
+        <article class="detail-card reveal"><div class="detail-icon">✦</div><span>Recepção</span><h3 data-reception-venue>Espaço Exemplo</h3><p data-reception-time>19:00</p><small data-reception-address>Endereço da recepção</small></article>
+        <article class="detail-card reveal"><div class="detail-icon">◇</div><span>Traje</span><h3>Social / Formal</h3><p>Elegância para celebrar</p><small>Vista-se para uma noite inesquecível.</small></article>
+      </div>
+      <div class="calendar-actions reveal"><button class="btn btn-dark" id="googleCalendar">Adicionar ao Google Calendar</button><button class="btn btn-soft" id="downloadIcs">Baixar calendário .ics</button></div>
+    </section>
+
+    <section class="section gallery-section" id="galeria">
+      <div class="section-heading reveal"><span class="eyebrow">Alguns dos nossos momentos</span><h2>Galeria de <em>Memórias</em></h2></div>
+      <div class="gallery" id="gallery">
+        <button class="gallery-item tall reveal" data-index="0"><img src="assets/images/gallery-1.jpg" alt="Momento do casal" loading="lazy"></button>
+        <button class="gallery-item reveal" data-index="1"><img src="assets/images/gallery-2.jpg" alt="Momento do casal" loading="lazy"></button>
+        <button class="gallery-item wide reveal" data-index="2"><img src="assets/images/gallery-3.jpg" alt="Momento do casal" loading="lazy"></button>
+        <button class="gallery-item reveal" data-index="3"><img src="assets/images/gallery-4.jpg" alt="Momento do casal" loading="lazy"></button>
+        <button class="gallery-item tall reveal" data-index="4"><img src="assets/images/gallery-5.jpg" alt="Momento do casal" loading="lazy"></button>
+        <button class="gallery-item reveal" data-index="5"><img src="assets/images/gallery-6.jpg" alt="Momento do casal" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="section video-section">
+      <div class="section-heading reveal"><span class="eyebrow">Momentos especiais</span><h2>Um pouco do nosso <em>amor</em></h2></div>
+      <div class="video-card reveal">
+        <video controls preload="metadata" poster="assets/images/video-poster.jpg">
+          <source src="assets/videos/momentos.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo.
+        </video>
+        <div class="video-caption"><h3>Nosso caminho até aqui</h3><p>Uma pequena coleção de momentos que guardamos no coração.</p></div>
+      </div>
+    </section>
+
+    <section class="section people" id="padrinhos">
+      <div class="section-heading reveal"><span class="eyebrow">Ao nosso lado</span><h2>Os nossos <em>Padrinhos</em></h2></div>
+      <div class="people-grid">
+        <article class="person-mini reveal"><img src="assets/images/godfather-1.jpg" alt="Padrinho" loading="lazy"><span>Padrinho</span><h3>João Silva</h3></article>
+        <article class="person-mini reveal"><img src="assets/images/godmother-1.jpg" alt="Madrinha" loading="lazy"><span>Madrinha</span><h3>Ana Silva</h3></article>
+        <article class="person-mini reveal"><img src="assets/images/godfather-2.jpg" alt="Padrinho" loading="lazy"><span>Padrinho</span><h3>Pedro Costa</h3></article>
+        <article class="person-mini reveal"><img src="assets/images/godmother-2.jpg" alt="Madrinha" loading="lazy"><span>Madrinha</span><h3>Laura Costa</h3></article>
+      </div>
+    </section>
+
+    <section class="section parents">
+      <div class="section-heading reveal"><span class="eyebrow">Com a bênção</span><h2>Dos nossos <em>Pais</em></h2></div>
+      <div class="parents-grid">
+        <div class="parent-box reveal"><span>Pais do Noivo</span><h3>Nome do Pai & Nome da Mãe</h3></div>
+        <div class="parent-box reveal"><span>Pais da Noiva</span><h3>Nome do Pai & Nome da Mãe</h3></div>
+      </div>
+    </section>
+
+    <section class="section location">
+      <div class="section-heading reveal"><span class="eyebrow">Esperamos por você</span><h2>Onde <em>Será</em></h2></div>
+      <div class="location-grid">
+        <div class="map-placeholder reveal"><iframe src="https://www.google.com/maps?q=Maputo%2C%20Mozambique&output=embed" loading="lazy" title="Mapa do local"></iframe></div>
+        <div class="location-info reveal"><h3 data-reception-venue>Espaço Exemplo</h3><p data-reception-address>Endereço da recepção</p><a class="btn btn-dark" href="https://www.google.com/maps" target="_blank" rel="noopener">Como chegar</a></div>
+      </div>
+    </section>
+
+    <section class="section dress">
+      <div class="section-heading reveal"><span class="eyebrow">Uma noite elegante</span><h2>Dress <em>Code</em></h2></div>
+      <div class="dress-card reveal"><div class="dress-icon">♔</div><h3>Social / Formal</h3><p>Escolha um traje elegante e confortável para celebrar conosco. O mais importante é trazer o seu melhor sorriso.</p></div>
+    </section>
+
+    <section class="section faq">
+      <div class="section-heading reveal"><span class="eyebrow">Tudo o que precisa saber</span><h2>Perguntas <em>Frequentes</em></h2></div>
+      <div class="accordion reveal">
+        <details><summary>Posso levar acompanhante?</summary><p>Consulte a indicação no seu convite individual. Se tiver dúvidas, fale conosco pelo WhatsApp.</p></details>
+        <details><summary>Existe estacionamento?</summary><p>Sim. Haverá estacionamento próximo ao local da recepção.</p></details>
+        <details><summary>Qual é o traje recomendado?</summary><p>O traje é social/formal.</p></details>
+        <details><summary>Como confirmar minha presença?</summary><p>Preencha o formulário RSVP abaixo. A confirmação será enviada diretamente pelo WhatsApp.</p></details>
+        <details><summary>Até quando posso confirmar?</summary><p>Pedimos que confirme sua presença até 30 dias antes do casamento.</p></details>
+      </div>
+    </section>
+
+    <section class="section gifts">
+      <div class="section-heading reveal"><span class="eyebrow">Seu carinho é o nosso presente</span><h2>Lista de <em>Casamento</em></h2></div>
+      <p class="center-text reveal">Se desejar nos presentear, deixamos algumas opções. O mais importante para nós é ter você presente.</p>
+      <div class="gift-grid">
+        <article class="gift-card reveal"><span>Transferência</span><h3>Banco Exemplo</h3><p id="bankData">Titular: Nome do Casal<br>Conta: 000000000</p><button class="copy-btn" data-copy="Titular: Nome do Casal | Conta: 000000000">Copiar dados</button></article>
+        <article class="gift-card reveal"><span>Carteira móvel</span><h3>M-Pesa</h3><p>258 84 000 0000</p><button class="copy-btn" data-copy="258840000000">Copiar número</button></article>
+        <article class="gift-card reveal"><span>Carteira móvel</span><h3>e-Mola</h3><p>258 86 000 0000</p><button class="copy-btn" data-copy="258860000000">Copiar número</button></article>
+      </div>
+    </section>
+
+    <section class="section rsvp" id="rsvp">
+      <div class="section-heading reveal"><span class="eyebrow">Faça parte deste momento</span><h2>Confirme sua <em>Presença</em></h2><p>Será uma alegria celebrar este dia ao seu lado.</p></div>
+      <form class="rsvp-form reveal" id="rsvpForm">
+        <div class="form-grid">
+          <label>Nome completo<input type="text" id="guestName" required placeholder="Seu nome"></label>
+          <label>WhatsApp<input type="tel" id="guestPhone" placeholder="+258 ..."></label>
+          <label>Número de convidados<input type="number" id="guestCount" min="1" max="10" value="1" required></label>
+          <label>Confirmação<select id="attendance"><option value="Sim">Sim, estarei presente</option><option value="Não">Infelizmente não poderei comparecer</option></select></label>
+        </div>
+        <label>Restrição alimentar<input type="text" id="food" placeholder="Nenhuma"></label>
+        <label>Mensagem para os noivos<textarea id="guestMessage" rows="4" placeholder="Deixe uma mensagem especial..."></textarea></label>
+        <button class="btn btn-dark" type="submit">Enviar confirmação pelo WhatsApp</button>
+        <p class="form-note">Ao enviar, o WhatsApp será aberto com a sua confirmação preenchida.</p>
+      </form>
+    </section>
+
+    <section class="section guestbook">
+      <div class="section-heading reveal"><span class="eyebrow">Palavras que ficam</span><h2>Livro de <em>Mensagens</em></h2></div>
+      <form class="message-form reveal" id="messageForm"><input id="messageName" required placeholder="Seu nome"><textarea id="messageText" required maxlength="300" placeholder="Escreva uma mensagem para os noivos..."></textarea><button class="btn btn-soft" type="submit">Deixar mensagem</button></form>
+      <div class="messages" id="messages"></div>
+    </section>
+
+    <section class="section share">
+      <div class="section-heading reveal"><span class="eyebrow">Leve o convite com você</span><h2>Compartilhe este <em>momento</em></h2></div>
+      <div class="share-actions reveal">
+        <button class="btn btn-dark" id="shareWhatsapp">Compartilhar no WhatsApp</button>
+        <button class="btn btn-soft" id="copyLink">Copiar link</button>
+      </div>
+      <div class="qr-card reveal"><div id="qrcode"></div><p>Aponte a câmera para abrir o convite.</p></div>
+    </section>
+
+    <section class="final-hero">
+      <div class="final-overlay"></div>
+      <div class="final-content reveal"><p class="eyebrow">Até lá...</p><h2>Mal podemos esperar para celebrar com você.</h2><p>Com amor, <span data-groom>Milton</span> & <span data-bride>Maria</span></p><strong data-date>25 • 12 • 2026</strong><a class="btn btn-light" href="#rsvp">Confirmar presença</a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><p><span data-groom>Milton</span> & <span data-bride>Paula</span></p><small>Feito com amor ❤️ · © 2026</small></footer>
+
+  <button class="music-btn" id="musicBtn" aria-label="Reproduzir música">♫</button>
+  <audio id="weddingMusic" loop><source src="assets/music/wedding-song.mpeg" type="audio/mpeg"></audio>
+  <button class="top-btn" id="topBtn" aria-label="Voltar ao topo">↑</button>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose">×</button><button class="lightbox-prev" id="lightboxPrev">‹</button><img id="lightboxImage" alt=""><button class="lightbox-next" id="lightboxNext">›</button><span id="lightboxCounter"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
