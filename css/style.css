@@ -145,7 +145,7 @@ h2 em{font-style:italic;color:var(--primary)}
 
 .person-image img{filter:saturate(.8)}
 
-.quote-band{padding:100px 8%;background:url("../assets/images/quote-bg.jpg") center/cover fixed;position:relative;color:#fff;text-align:center}
+.quote-band{padding:100px 8%;background:url("../assets/images/img-1.png") center/cover fixed;position:relative;color:#fff;text-align:center}
 
 .quote-band:before{content:"";position:absolute;inset:0;background:#3b3029aa}
 

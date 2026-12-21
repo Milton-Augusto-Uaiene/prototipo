@@ -13,7 +13,7 @@ const weddingConfig = {
     venue: "Espaço Exemplo",
     address: "Endereço da recepção"
   },
-  whatsappNumber: "258840000000",
+  whatsappNumber: "+258845551452",
   siteUrl: window.location.href,
   music: "assets/music/wedding-song.mp3",
   theme: "elegance",
